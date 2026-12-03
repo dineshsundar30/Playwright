@@ -44,7 +44,7 @@ def test_firefoxBrowser(playwright: Playwright):
 
 
 
-# get_by_label   will work only Either your it should be wrapped in the label or  it has to be associated (linked ) with that label tag with ID. it can pass a reference of its id.
+# get_by_label   will work only Either your it should be wrapped in the label or  it has to be associated (linked ) with that label tag with ID. for Example for attribute and ID should be same.
 
 
 
