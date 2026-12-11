@@ -14,7 +14,7 @@ def test_playwrightShortCut(page: Page):
     page.goto("https://rahulshettyacademy.com")
 
 
-#-- #terms  .text-info  tagName
+#-- we can crete a css usig  #id_name ,  .class_name ,  tagName
 def test_coreLocators(page:Page):
     page.goto("https://rahulshettyacademy.com/loginpagePractise/")
     page.get_by_label("Username:").fill("rahulshettyacademy")
