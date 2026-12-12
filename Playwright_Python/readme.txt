@@ -12,3 +12,7 @@ For playwright installation
 to run test's
     pytest test_main.py -s -v                         --> to run file
     pytest -k "test_more_check" -s -v --headed        --> to run test with keyword
+
+to generate a code 
+
+playwright codegen https://rahulshettyacademy.com/loginpagePractise/
