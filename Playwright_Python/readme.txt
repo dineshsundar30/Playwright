@@ -14,5 +14,8 @@ to run test's
     pytest -k "test_more_check" -s -v --headed        --> to run test with keyword
 
 to generate a code 
-
 playwright codegen https://rahulshettyacademy.com/loginpagePractise/
+
+to get trac
+pyest --tracing on --html=report.html
+
