@@ -17,5 +17,5 @@ to generate a code
 playwright codegen https://rahulshettyacademy.com/loginpagePractise/
 
 to get trac
-pyest --tracing on --html=report.html      # retain-on-failure or off or on
+pyest --tracing on --html=report.html      # retain-on-failure or off or on     -- view the zip file https://trace.playwright.dev/
 
